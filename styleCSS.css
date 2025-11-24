@@ -1,0 +1,61 @@
+.BodyColor{
+    background-color: darkturquoise;
+}
+.homeHead{
+    text-align: center;
+    font-size: 75px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: chartreuse;
+}
+.directory{
+    text-align: center;
+    border: firebrick 5px dashed;
+    font-family: monospace;
+    color: chocolate;
+    font-size: 49px;
+}
+#img1{
+    text-align: center;
+}
+.pB{
+    color: rgb(255, 0, 64);
+    background-color: lightblue;
+    padding: 75px;
+    border: 8px dashed;
+}
+#pBHover:hover{
+    color: rgb(0, 0, 0);
+    background-color: greenyellow;
+    border: 8px cyan dashed;
+}
+.info{
+    font-family: cursive;
+    font-size: 50px;
+    color: blueviolet;
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(3, 50px);
+    grid-template-rows: repeat(3, 50px);
+    text-align: center;
+    gap: 5px;
+}
+.flash{
+    width: 50px;
+    height: 50px;
+    background-color: black;
+}
+body{
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.colorButton{
+    margin-top: 10px;
+    padding: 10px;
+    font-size: 16px;
+}
